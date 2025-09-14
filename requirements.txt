@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+mlflow
+joblib
+jupyter
+shap
+python-multipart

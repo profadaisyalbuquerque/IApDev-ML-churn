@@ -1,0 +1,13 @@
+# Ambiente virtual
+venv/
+
+# Arquivos de cache do Python e Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Pasta do MLflow gerada localmente
+mlruns/
+
+# Modelos salvos (serão rastreados pelo MLflow, não pelo Git)
+*.pkl
+*.joblib
